@@ -1,0 +1,6 @@
+[submodule "DroneID"]
+	path = DroneID
+	url = https://github.com/alphafox02/DroneID
+[submodule "dump1090"]
+	path = dump1090
+	url = https://github.com/antirez/dump1090.git
